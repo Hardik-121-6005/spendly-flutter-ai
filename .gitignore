@@ -46,3 +46,6 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Eclipse / VS Code Java settings
+android/.settings/
